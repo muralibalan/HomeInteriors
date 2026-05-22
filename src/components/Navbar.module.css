@@ -1,0 +1,95 @@
+.appbar {
+  background: rgba(9, 9, 9, 0.92);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.toolbar {
+  min-height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logoMark {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(212,175,55,1), rgba(255,255,255,0.1));
+  color: #111;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.brand strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.brand p {
+  margin: 0;
+  color: #b1a597;
+  font-size: 0.78rem;
+}
+
+.navLinks {
+  display: flex;
+  gap: 1.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.link {
+  color: #c0b6aa;
+  font-size: 0.92rem;
+  transition: color 0.25s ease;
+}
+
+.link:hover,
+.activeLink {
+  color: #d4af37;
+}
+
+.cta {
+  white-space: nowrap;
+}
+
+.menuToggle {
+  display: none;
+  color: #fff;
+}
+
+@media (max-width: 960px) {
+  .navLinks {
+    position: fixed;
+    inset: 80px 0 0 0;
+    padding: 2rem;
+    background: rgba(8, 8, 8, 0.96);
+    flex-direction: column;
+    align-items: flex-start;
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.35s ease, opacity 0.35s ease;
+  }
+
+  .navLinks.active {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .menuToggle {
+    display: inline-flex;
+  }
+}

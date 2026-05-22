@@ -1,0 +1,57 @@
+.footer {
+  padding: 64px 0 40px;
+  background: linear-gradient(180deg, rgba(14,14,14,0.96), #070707 95%);
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.text {
+  color: #b9aea3;
+  max-width: 420px;
+}
+
+.sectionTitle {
+  color: #f8f4ef;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.linkColumn {
+  display: grid;
+  gap: 12px;
+}
+
+.linkColumn a {
+  color: #c0b6aa;
+  transition: color 0.25s ease;
+}
+
+.linkColumn a:hover {
+  color: #d4af37;
+}
+
+.socials {
+  display: flex;
+  gap: 12px;
+}
+
+.bottomRow {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.07);
+  padding-top: 24px;
+}
+
+.copy {
+  color: #8f8576;
+  font-size: 0.9rem;
+}
